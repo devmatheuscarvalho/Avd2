@@ -1,0 +1,65 @@
+
+
+.layout-perfil {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+  gap: 20px;
+}
+
+.perfil-container {
+  grid-area: main;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+  background-color: #1d0a38;
+  border-radius: 8px;
+}
+
+.perfil-avatar {
+  font-size: 56px;
+}
+
+.perfil-avatar .material-icons {
+  font-size: 96px;
+}
+
+.perfil-email {
+  color: #b9a9c9;
+  margin-bottom: 20px;
+}
+
+.perfil-bloco {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.perfil-bloco h3 {
+  margin-bottom: 10px;
+  border-bottom: 3px solid #00e676;
+  padding-bottom: 5px;
+}
+
+.perfil-lista {
+  list-style: none;
+  color: #b9a9c9;
+}
+
+.perfil-lista li {
+  padding: 8px 0;
+  border-bottom: 1px solid #3a2e4d;
+}
+
+.sem-itens {
+  color: #b9a9c9;
+}
+.material-icons {
+  font-size: 38px;
+  vertical-align: middle;
+  margin-right: 5px;
+}

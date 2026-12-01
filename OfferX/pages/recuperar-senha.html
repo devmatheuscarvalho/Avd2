@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Recuperar senha</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/login.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div id="card">
+      <img class="logo-card" src="../img/logo-verde.png" alt="ØfferX" />
+      <h1 class="texto-destaque">Recuperar senha</h1>
+
+      <form id="form-recuperar" novalidate>
+        <p class="texto-instrucao">
+          Digite o e-mail da sua conta. Vamos enviar um link para você criar uma
+          nova senha.
+        </p>
+        <label class="texto-fixo" for="email-recuperar">E-mail:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="email" name="email-recuperar" id="email-recuperar" placeholder="E-mail" required />
+        </div>
+        <span id="erro-email-recuperar"></span>
+
+        <button type="submit" class="botao">Enviar link de recuperação</button>
+
+        <a href="login.html" class="texto-link">Voltar para o login</a>
+      </form>
+
+      <div id="confirmacao-envio" class="escondido">
+        <p class="texto-instrucao">
+          Se o e-mail <strong id="email-enviado"></strong> estiver cadastrado,
+          você vai receber um link para redefinir sua senha em instantes.
+        </p>
+        <a href="login.html" class="texto-link">Voltar para o login</a>
+      </div>
+    </div>
+    <script src="../js/validacao.js"></script>
+    <script src="../js/recuperar-senha.js"></script>
+  </body>
+</html>

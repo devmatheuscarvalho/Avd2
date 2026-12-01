@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Meu perfil</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/home.css" />
+    <link rel="stylesheet" href="../css/perfil.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div class="layout-perfil">
+      <header class="cabecalho">
+        <a href="home.html" class="logo">
+          <img src="../img/logo-verde.png" alt="ØfferX" />
+        </a>
+        <nav>
+          <ul class="menu">
+            <li>
+              <a href="home.html"> <span class="material-icons">home</span></a>
+            </li>
+            <li>
+              <a href="perfil.html"
+                ><span class="material-icons">account_circle</span></a
+              >
+            </li>
+            <li>
+              <a href="login.html" id="link-sair"
+                ><span class="material-icons">logout</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="perfil-container">
+        <div class="perfil-avatar">
+          <span class="material-icons">account_circle</span>
+        </div>
+        <h2 id="perfil-nome"></h2>
+        <p class="perfil-email" id="perfil-email"></p>
+
+        <div class="perfil-bloco">
+          <h3>Endereço</h3>
+          <ul class="perfil-lista" id="lista-endereco"></ul>
+          <p class="sem-itens escondido" id="sem-endereco">
+            Nenhum endereço cadastrado.
+          </p>
+        </div>
+
+        <div class="perfil-bloco">
+          <h3>Lista de desejos</h3>
+          <ul class="perfil-lista" id="lista-desejos"></ul>
+          <p class="sem-itens escondido" id="sem-desejos">
+            Você ainda não adicionou nenhum jogo à lista de desejos.
+          </p>
+        </div>
+      </main>
+
+      <footer>
+        <p>© 2026 ØfferX. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+
+    <script src="../js/armazenamento.js"></script>
+    <script src="../js/perfil.js"></script>
+  </body>
+</html>

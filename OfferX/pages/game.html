@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Red Dead Redemption 2</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/home.css" />
+    <link rel="stylesheet" href="../css/game.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div class="layout-jogo">
+      <header class="cabecalho">
+        <a href="home.html" class="logo">
+          <img src="../img/logo-verde.png" alt="ØfferX" />
+        </a>
+        <nav>
+          <ul class="menu">
+            <li>
+              <a href="home.html"> <span class="material-icons">home</span></a>
+            </li>
+            <li>
+              <a href="perfil.html"
+                ><span class="material-icons">account_circle</span></a
+              >
+            </li>
+            <li>
+              <a href="login.html" id="link-sair"
+                ><span class="material-icons">logout</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <h1 class="titulo-jogo">Red Dead Redemption 2</h1>
+
+      
+      <section class="galeria">
+        <img
+          id="imagem-principal"
+          class="captura"
+          src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
+          alt="Imagem de Red Dead Redemption 2"
+        />
+        <div class="miniaturas-detalhe">
+          <img
+            src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
+            alt="Miniatura 1"
+            class="selecionada"
+          />
+          <img
+            src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961"
+            alt="Miniatura 2"
+          />
+          <img
+            src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961"
+            alt="Miniatura 3"
+          />
+          <img
+            src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961"
+            alt="Miniatura 4"
+          />
+        </div>
+      </section>
+
+      
+      <section class="compra">
+        <h3>Comparação de preços</h3>
+        <div class="item-preco" data-preco="89.90">
+          <span class="nome-loja">Steam</span>
+          <del>R$299,90</del>
+          <span class="preco-loja">R$89,90</span>
+        </div>
+        <div class="item-preco" data-preco="119.90">
+          <span class="nome-loja">Epic Games</span>
+          <del>R$299,90</del>
+          <span class="preco-loja">R$119,90</span>
+        </div>
+        <div class="item-preco selecionada" data-preco="84.90">
+          <span class="nome-loja">Nuuvem</span>
+          <del>R$299,90</del>
+          <span class="preco-loja">R$84,90</span>
+        </div>
+
+        <div class="linha-compra">
+          <input
+            type="text"
+            id="campo-cupom"
+            placeholder="Cupom de desconto"
+            aria-label="Cupom de desconto"
+          />
+          <button type="button" id="btn-comprar" class="btn-comprar">
+            COMPRAR
+          </button>
+        </div>
+        <p id="mensagem-compra" class="mensagem-compra"></p>
+
+        <div class="acoes-detalhe">
+          <button type="button" id="btn-desejo" class="btn-desejo">
+            + Lista de desejos
+          </button>
+          <a href="perfil.html" class="btn-lista">Ver a sua lista</a>
+        </div>
+      </section>
+
+      
+      <aside class="info">
+        <img
+          class="capa"
+          src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961"
+          alt="Capa de Red Dead Redemption 2"
+        />
+        <p class="descricao">
+          Arthur Morgan e a gangue Van der Linde são forçados a fugir. Com
+          agentes federais e caçadores de recompensas no seu encalço, a gangue
+          precisa roubar, assaltar e lutar para sobreviver no impiedoso coração
+          dos Estados Unidos.
+        </p>
+        <div class="meta-detalhes">
+          <span>Análises recentes: Muito positivas (13.839)</span>
+          <span>Análises em PT-BR: Extremamente positivas (50.478)</span>
+          <span>Data de lançamento: 5/dez./2019</span>
+          <span>
+            Desenvolvedor:
+            <a href="https://www.rockstargames.com/" target="_blank"
+              >Rockstar Games</a
+            >
+          </span>
+          <span>
+            Distribuidora:
+            <a href="https://www.rockstargames.com/" target="_blank"
+              >Rockstar Games</a
+            >
+          </span>
+        </div>
+      </aside>
+
+      <footer>
+        <p>© 2026 ØfferX. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+
+    <script src="../js/armazenamento.js"></script>
+    <script src="../js/game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Criar conta</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/login.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div id="card">
+      <img class="logo-card" src="../img/logo-verde.png" alt="ØfferX" />
+      <h1 class="texto-destaque">Criar conta</h1>
+
+      <form id="form-cadastro" novalidate>
+        <label class="texto-fixo" for="nome-cadastro">Nome completo:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="nome-cadastro" id="nome-cadastro" placeholder="Nome completo" required />
+        </div>
+        <span id="erro-nome"></span>
+
+        <label class="texto-fixo" for="email-cadastro">E-mail:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="email" name="email-cadastro" id="email-cadastro" placeholder="E-mail" required />
+        </div>
+        <span id="erro-email-cadastro"></span>
+
+        <label class="texto-fixo" for="telefone-cadastro">Telefone:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="telefone-cadastro" id="telefone-cadastro" placeholder="(00) 00000-0000" maxlength="15" required />
+        </div>
+        <span id="erro-telefone"></span>
+
+        <label class="texto-fixo" for="cep-cadastro">CEP:</label>
+        <div class="campo-wrapper">
+          
+          <input class="quadro" type="text" name="cep-cadastro" id="cep-cadastro" placeholder="00000-000" maxlength="9" required />
+          <button type="button" id="btn-buscar-cep" class="botao-cep" title="Buscar endereço">
+            <span class="material-icons">search</span>
+          </button>
+        </div>
+        <span id="erro-cep"></span>
+
+        <label class="texto-fixo" for="rua-cadastro">Rua:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="rua-cadastro" id="rua-cadastro" placeholder="Rua" required />
+        </div>
+        <span id="erro-rua"></span>
+
+        <label class="texto-fixo" for="numero-cadastro">Número:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="numero-cadastro" id="numero-cadastro" placeholder="Número" required />
+        </div>
+        <span id="erro-numero"></span>
+
+        <label class="texto-fixo" for="bairro-cadastro">Bairro:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="bairro-cadastro" id="bairro-cadastro" placeholder="Bairro" required />
+        </div>
+        <span id="erro-bairro"></span>
+
+        <label class="texto-fixo" for="cidade-cadastro">Cidade:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="cidade-cadastro" id="cidade-cadastro" placeholder="Cidade" required />
+        </div>
+        <span id="erro-cidade"></span>
+
+        <label class="texto-fixo" for="uf-cadastro">Estado (UF):</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="text" name="uf-cadastro" id="uf-cadastro" placeholder="RJ" maxlength="2" required />
+        </div>
+        <span id="erro-uf"></span>
+
+        <label class="texto-fixo" for="senha-cadastro">Senha:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="password" name="senha-cadastro" id="senha-cadastro" placeholder="Senha" required />
+          <button type="button" id="toggle-senha-cadastro" class="toggle-senha" title="Mostrar/ocultar senha">
+            <span class="material-icons">visibility_off</span>
+          </button>
+        </div>
+        <span id="erro-senha-cadastro"></span>
+
+        <label class="texto-fixo" for="confirmar-senha-cadastro">Confirmar senha:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="password" name="confirmar-senha-cadastro" id="confirmar-senha-cadastro" placeholder="Confirmar senha" required />
+          <button type="button" id="toggle-confirmar-senha" class="toggle-senha" title="Mostrar/ocultar senha">
+            <span class="material-icons">visibility_off</span>
+          </button>
+        </div>
+        <span id="erro-confirmar-senha"></span>
+
+        <button type="submit" class="botao">Criar conta</button>
+
+        <a href="login.html" class="texto-link">Já tem conta? Entrar</a>
+      </form>
+
+      
+      <div id="confirmacao-cadastro" class="escondido">
+        <p class="texto-instrucao">Conta criada com sucesso! Agora é só entrar.</p>
+        <a href="login.html" class="texto-link">Ir para o login</a>
+      </div>
+    </div>
+    <script src="../js/validacao.js"></script>
+    <script src="../js/armazenamento.js"></script>
+    <script src="../js/cadastro.js"></script>
+  </body>
+</html>

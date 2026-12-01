@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Entrar</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/login.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div id="card">
+      <img class="logo-card" src="../img/logo-verde.png" alt="ØfferX" />
+      <h1 class="texto-destaque">Login</h1>
+      
+      <form id="form-login" novalidate>
+        <label class="texto-fixo" for="resemail">E-mail:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="email" name="resemail" id="resemail" placeholder="E-mail" required />
+        </div>
+        <span id="erro-email"></span>
+
+        <label class="texto-fixo" for="ressenha">Senha:</label>
+        <div class="campo-wrapper">
+          <input class="quadro" type="password" name="ressenha" id="ressenha" placeholder="Senha" required />
+          <button type="button" id="toggle-senha" class="toggle-senha" title="Mostrar/ocultar senha">
+            <span class="material-icons">visibility_off</span>
+          </button>
+        </div>
+        <span id="erro-senha"></span>
+
+        <span id="erro-login"></span>
+
+        <a href="cadastro.html" class="texto-link">Criar conta</a>
+        <a href="recuperar-senha.html" class="texto-link">Esqueceu a senha?</a>
+        <button type="submit" class="botao">Acessar</button>
+      </form>
+    </div>
+    
+    <script src="../js/validacao.js"></script>
+    <script src="../js/armazenamento.js"></script>
+    <script src="../js/login.js"></script>
+  </body>
+</html>

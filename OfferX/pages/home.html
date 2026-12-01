@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ØfferX – Ofertas de jogos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../css/home.css" />
+    <link rel="icon" type="image/png" href="../img/favicon.png" />
+  </head>
+  <body>
+    <div class="layout">
+      <header class="cabecalho">
+        <a href="home.html" class="logo">
+          <img src="../img/logo-verde.png" alt="ØfferX" />
+        </a>
+        <nav>
+          <ul class="menu">
+            <li>
+              <a href="home.html"> <span class="material-icons">home</span></a>
+            </li>
+            <li>
+              <a href="perfil.html"
+                ><span class="material-icons">account_circle</span></a
+              >
+            </li>
+            <li>
+              <a href="login.html" id="link-sair"
+                ><span class="material-icons">logout</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <h1>
+          Descubra os <span class="verde">melhores jogos</span> com
+          <span class="verde">ofertas incríveis!</span>
+        </h1>
+        <div class="campo-busca">
+          <span class="material-icons">search</span>
+          <input
+            type="text"
+            id="campo-busca"
+            placeholder="Buscar jogos..."
+            aria-label="Buscar jogos"
+          />
+        </div>
+      </section>
+
+      <aside class="lateral" id="lateral">
+        
+        <button type="button" id="btn-filtros" class="btn-filtros">
+          Filtros
+        </button>
+        <div class="filtros">
+          <h3>Categorias</h3>
+          <div class="categorias">
+            <button type="button" data-categoria="todos" class="ativa">
+              Todos
+            </button>
+            <button type="button" data-categoria="acao">Ação/Aventura</button>
+            <button type="button" data-categoria="fps">FPS</button>
+            <button type="button" data-categoria="rpg">RPG</button>
+            <button type="button" data-categoria="estrategia">
+              Estratégia
+            </button>
+            <button type="button" data-categoria="battle-royale">
+              Battle Royale
+            </button>
+            <button type="button" data-categoria="moba">MOBA</button>
+          </div>
+
+          <label for="ordem">Ordenar por:</label>
+          <select id="ordem">
+            <option value="popular">Mais popular</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+          </select>
+        </div>
+      </aside>
+
+      <main class="principal">
+        <h2>Todos os jogos</h2>
+        <p class="contador" id="contador"></p>
+
+        
+        <section class="lista-jogos">
+          <article
+            class="jogo"
+            data-categoria="acao"
+            data-preco="89.90"
+            data-posicao="1"
+          >
+            <a href="game.html">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961"
+                alt="Red Dead Redemption 2"
+              />
+              <h4>Red Dead Redemption 2</h4>
+            </a>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$299,90</del></p>
+            <p class="preco-novo">R$89,90</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="acao"
+            data-preco="75.90"
+            data-posicao="2"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1765479644"
+              alt="GTA V"
+            />
+            <h4>Grand Theft Auto V</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$149,90</del></p>
+            <p class="preco-novo">R$75,90</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="acao"
+            data-preco="55.65"
+            data-posicao="3"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1773400635"
+              alt="Death Stranding"
+            />
+            <h4>Death Stranding</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$159,90</del></p>
+            <p class="preco-novo">R$55,65</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="fps"
+            data-preco="136.90"
+            data-posicao="4"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1776865359"
+              alt="ARC Raiders"
+            />
+            <h4>ARC Raiders</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$171,80</del></p>
+            <p class="preco-novo">R$136,90</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="acao"
+            data-preco="18.74"
+            data-posicao="5"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391220/header.jpg?t=1766187095"
+              alt="Rise of Tomb Raider"
+            />
+            <h4>Rise of Tomb Raider</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$124,99</del></p>
+            <p class="preco-novo">R$18,74</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="acao"
+            data-preco="131.00"
+            data-posicao="6"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg?t=1727301927"
+              alt="Naruto Storm Connections"
+            />
+            <h4>NARUTO X BORUTO Storm Connections</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$327,50</del></p>
+            <p class="preco-novo">R$131,00</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="rpg"
+            data-preco="29.97"
+            data-posicao="7"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg"
+              alt="The Witcher 3 Wild Hunt"
+            />
+            <h4>The Witcher 3: Wild Hunt</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$99,90</del></p>
+            <p class="preco-novo">R$29,97</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+          <article
+            class="jogo"
+            data-categoria="estrategia"
+            data-preco="99.50"
+            data-posicao="8"
+          >
+            <img
+              src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg"
+              alt="Age of Empires IV"
+            />
+            <h4>Age of Empires IV</h4>
+            <p class="plataforma">PC</p>
+            <p class="preco-antigo"><del>R$199,00</del></p>
+            <p class="preco-novo">R$99,50</p>
+            <p class="tempo-restante">1d restante</p>
+          </article>
+        </section>
+
+        <p id="aviso-vazio" class="aviso-vazio escondido">
+          Nenhum jogo encontrado por enquanto.
+        </p>
+      </main>
+
+      <footer>
+        <p>© 2026 ØfferX. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+
+    <script src="../js/armazenamento.js"></script>
+    <script src="../js/filtro.js"></script>
+  </body>
+</html>
